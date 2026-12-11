@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JARVIS</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css?v=2" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"><span></span></div>
+          <div><p class="eyebrow">Personal Intelligence</p><h1>JARVIS</h1></div>
+        </div>
+        <div class="status"><span class="status-dot"></span><span id="statusText">ONLINE</span></div>
+      </header>
+      <section class="workspace">
+        <aside class="system-panel">
+          <div class="panel-heading"><span>SYSTEM STATUS</span><span class="live">LIVE</span></div>
+          <div class="orb-wrap"><div class="orb-rings" id="orb"><div class="orb-core"><div class="orb-pulse"></div></div></div></div>
+          <div class="metrics">
+            <div class="metric"><span>CPU</span><strong id="cpuValue">42%</strong><div class="bar"><i id="cpuBar" style="width:42%"></i></div></div>
+            <div class="metric"><span>MEMORY</span><strong id="memoryValue">68%</strong><div class="bar"><i id="memoryBar" style="width:68%"></i></div></div>
+            <div class="metric"><span>NETWORK</span><strong id="networkValue">STABLE</strong><div class="bar"><i style="width:88%"></i></div></div>
+          </div>
+          <button class="voice-button" id="voiceButton" type="button"><span class="mic-icon" aria-hidden="true"></span><span id="voiceLabel">ACTIVATE VOICE</span></button>
+          <p class="voice-hint" id="voiceHint">Say "Hey Jarvis" or type a command</p>
+        </aside>
+        <section class="console">
+          <div class="console-heading"><div><p class="eyebrow">Interface</p><h2>Command Console</h2></div><time id="clock"></time></div>
+          <div class="conversation" id="conversation" aria-live="polite">
+            <article class="message jarvis"><div class="avatar">J</div><div class="bubble"><span class="sender">JARVIS</span><p>All systems operational. How may I assist you?</p></div></article>
+          </div>
+          <form class="command-form" id="commandForm">
+            <label class="sr-only" for="commandInput">Enter a command</label>
+            <input id="commandInput" type="text" autocomplete="off" placeholder="Enter a command..." />
+            <button type="submit" aria-label="Send command"><span>EXECUTE</span><span class="send-arrow">→</span></button>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="app.js?v=2"></script>
+  </body>
+</html>
